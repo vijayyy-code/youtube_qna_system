@@ -1,0 +1,7 @@
+streamlit
+yt-dlp
+groq
+python-dotenv
+faiss-cpu
+sentence-transformers
+numpy
