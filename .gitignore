@@ -4,3 +4,5 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 .vscode/
+data/cache/
+data/tmp/
